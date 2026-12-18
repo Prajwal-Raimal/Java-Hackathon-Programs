@@ -1,0 +1,34 @@
+package hackathon_round_bank_set.section_second.problem_one;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Frequency {
+	public static void main(String[] args) {
+
+		String str = "programming";
+
+		int maxCount = 0;
+		char maxChar = ' ';
+
+		for (int i = 0; i < str.length(); i++) {
+
+			int count = 0;
+
+			for (int j = 0; j < str.length(); j++) {
+
+				if (str.charAt(i) == str.charAt(j)) {
+					count++;
+				}
+			}
+
+			if (count > maxCount) {
+				maxCount = count;
+				maxChar = str.charAt(i);
+			}
+		}
+
+		System.out.println("Maximum frequency character = " + maxChar);
+		System.out.println("Frequency = " + maxCount);
+	}
+}
